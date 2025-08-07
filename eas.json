@@ -1,0 +1,42 @@
+{
+  "cli": {
+    "version": ">= 16.17.4",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_KEY": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIzZmQ2ZjRjNTU3YmYxOGMwMDdlNWY1M2VlYzI4NzYzMSIsIm5iZiI6MTc1MzI1MjQ4My43OTEwMDAxLCJzdWIiOiI2ODgwODI4MzczMGFiNTcyYjY4YTU2ZmMiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.onHPJT4apZoNxzvmjb0XEdSJVDcI2fLni7v4ZIv8rrs",
+        "EXPO_PUBLIC_APPWRITE_PROJECT_ID": "68906bb5003c116cc6ab",
+        "EXPO_PUBLIC_APPWRITE_ENDPOINT": "https://nyc.cloud.appwrite.io/v1",
+        "EXPO_PUBLIC_APPWRITE_DATABASE_ID": "689070a70015a4b90813",
+        "EXPO_PUBLIC_APPWRITE_COLLECTION_ID": "689070f80037724f9b64"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_KEY": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIzZmQ2ZjRjNTU3YmYxOGMwMDdlNWY1M2VlYzI4NzYzMSIsIm5iZiI6MTc1MzI1MjQ4My43OTEwMDAxLCJzdWIiOiI2ODgwODI4MzczMGFiNTcyYjY4YTU2ZmMiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.onHPJT4apZoNxzvmjb0XEdSJVDcI2fLni7v4ZIv8rrs",
+        "EXPO_PUBLIC_APPWRITE_PROJECT_ID": "68906bb5003c116cc6ab",
+        "EXPO_PUBLIC_APPWRITE_ENDPOINT": "https://nyc.cloud.appwrite.io/v1",
+        "EXPO_PUBLIC_APPWRITE_DATABASE_ID": "689070a70015a4b90813",
+        "EXPO_PUBLIC_APPWRITE_COLLECTION_ID": "689070f80037724f9b64"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_API_KEY": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIzZmQ2ZjRjNTU3YmYxOGMwMDdlNWY1M2VlYzI4NzYzMSIsIm5iZiI6MTc1MzI1MjQ4My43OTEwMDAxLCJzdWIiOiI2ODgwODI4MzczMGFiNTcyYjY4YTU2ZmMiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.onHPJT4apZoNxzvmjb0XEdSJVDcI2fLni7v4ZIv8rrs",
+        "EXPO_PUBLIC_APPWRITE_PROJECT_ID": "68906bb5003c116cc6ab",
+        "EXPO_PUBLIC_APPWRITE_ENDPOINT": "https://nyc.cloud.appwrite.io/v1",
+        "EXPO_PUBLIC_APPWRITE_DATABASE_ID": "689070a70015a4b90813",
+        "EXPO_PUBLIC_APPWRITE_COLLECTION_ID": "689070f80037724f9b64"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

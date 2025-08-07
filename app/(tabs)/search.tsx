@@ -20,9 +20,14 @@ export default function Search() {
   } = useFetch(() => fetchPopularMovies({ query: searchQuery }), false);
 
   useEffect(() => {
+    // updateSearchCount(searchQuery, movies[0]);
     const timeoutId = setTimeout(async () => {
       if (searchQuery.trim()) {
         await loadMovies();
+        if (movies && movies.length > 0 && movies[0]) {
+          // Update search count for the first movie in the results
+          await updateSearchCount(searchQuery, movies[0]);
+        }
       } else {
         reset();
       }
@@ -103,4 +108,21 @@ export default function Search() {
       />
     </View>
   );
+}
+async function updateSearchCount(searchQuery: string, movie: any) {
+  try {
+    // Example: Send a POST request to your backend to update search count
+    await fetch('/api/search-count', {
+      method: 'POST',
+      body: JSON.stringify({
+        query: searchQuery,
+        movieId: movie.id,
+      }),
+      headers: {
+        'Content-Type': 'application/json',
+      },
+    });
+  } catch (error) {
+    console.error('Failed to update search count:', error);
+  }
 }

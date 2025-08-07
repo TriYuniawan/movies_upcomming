@@ -5,6 +5,7 @@ import images from '@/constants/images';
 import { fetchPopularMovies } from '@/services/api';
 import useFetch from '@/services/useFetch';
 import { useRouter } from 'expo-router';
+
 import {
   ActivityIndicator,
   FlatList,
@@ -40,18 +41,22 @@ export default function Index() {
             className="mt-10 self-center"
           />
         ) : moviesError ? (
-          <Text>Error : {moviesError}</Text>
+          <Text>Error : {moviesError} </Text>
         ) : (
           <View></View>
         )}
         <View className="flex-1 mt-5">
           <SearchBar
+            value=""
+            onChangeText={() => {}}
             onPress={() => router.push('/search')}
             placeholder="search for movie"
           />
+
           <Text className="text-lg text-white font-bold mt-5 mb-3">
             Latest Movie
           </Text>
+
           <FlatList
             data={movies}
             renderItem={({ item }) => <MovieCard {...item} />}
